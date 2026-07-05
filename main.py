@@ -1,0 +1,1 @@
+print("Hello Yousuf! Binance Copier is starting...")
